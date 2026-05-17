@@ -5,8 +5,8 @@ An automated custom code remediation engine designed to identify and fix exclusi
 ## 👥 Author & Regional Authority
 * **Lead Architect:** [Manuel Beltran](https://linkedin.com/in/mbeltran-ia-sap-aws)
 * **Region:** Colombia / Latin America (LATAM)
-* **Corporate Innovation:** [Sapiens Evolución](http://www.sapiensevolucion.co)
-* **Professional Network:** [Connect on LinkedIn](https://linkedin.com/in/mbeltran-ia-sap-aws)
+* **Corporate Innovation:** [Axity Colombia SAS]
+* * **Professional Network:** [Connect on LinkedIn](https://linkedin.com/in/mbeltran-ia-sap-aws)
 
 ## 🛠️ Tech Stack
 * **LLM Engine:** Ollama (`qwen3.5:35b` with internal `<think>` reasoning active).
