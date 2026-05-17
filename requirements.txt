@@ -1,0 +1,4 @@
+chromadb>=0.4.24
+onnxruntime>=1.17.0
+ollama>=0.1.7
+python-dotenv>=1.0.1
